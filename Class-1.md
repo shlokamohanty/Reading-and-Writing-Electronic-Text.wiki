@@ -3,6 +3,8 @@ We went over some computer-generated texts
 * Articulations
 * Compasses - sound
 
+[series of computer generated books](https://counterpathpress.org/using-electricity)
+
 Learnt that Project Gutenbery has free ebooks
 
 Learnt about chiasmus in poetry. It's also very common in biblical text.
