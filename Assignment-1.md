@@ -1,4 +1,4 @@
-The poetry generator that I made is based on Christopher Strachey's "Love Letter Generator", which was written for the Manchester Mark I in 1952. I used poetry that I wrote in the past couple of days, and based on that, I made a "Love Letter Generator" but, the tone of the letters sound more yearnful.
+The poetry generator that I made is based on Christopher Strachey's "Love Letter Generator", which was written for the Manchester Mark I in 1952. I used poetry that I wrote in the past couple of days, and based on that, I made a "Love Letter Generator" but, the tone of the letters sound more yearnful, and, unlike the generator, I inputted some phrases directly into the letter, more similar to 'A House of Dust'.
 
 ***
 
