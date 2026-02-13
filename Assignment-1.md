@@ -31,3 +31,5 @@ The poetry generator that I made is based on Christopher Strachey's "Love Letter
 `Shloka`
 
 ***
+
+[link to jupyter notebook](https://github.com/shlokamohanty/Reading-and-Writing-Electronic-Text/blob/main/poetry_generator.ipynb)
