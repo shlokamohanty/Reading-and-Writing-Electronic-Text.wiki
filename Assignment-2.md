@@ -16,4 +16,4 @@ For this Assignment, I used epistolary poems as my form of genre study. From rea
 
 `We tossed and turned. We tumbled down the hill, yet slumbered through the night. You woke up with your hair ruffled, and I put my fingers through it to set it for the day as the sun fell on your face, brushing off the wet June grass. We chuckled at the end of the hill, and the day broke in.`
 
-[Assignment 2](epistolary_poems.ipynb)
+[Assignment 2](https://github.com/shlokamohanty/Reading-and-Writing-Electronic-Text/blob/main/epistolary_poems.ipynb)
